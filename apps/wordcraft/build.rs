@@ -47,8 +47,10 @@ fn main() {
         return;
     }
     let mut res = winresource::WindowsResource::new();
+    // A Nightly keeps upstream's ProductName: packaging/windows/{package,nightly}.ps1 read it to
+    // tell the channels apart. The Nightly channel is upstream's and is not built here.
     res.set_icon(build_channel::windows_icon_path(nightly))
-        .set("ProductName", if nightly { "Atelier Scribe Nightly" } else { "Atelier Scribe" })
+        .set("ProductName", if nightly { "WordCraft Nightly" } else { "Atelier Scribe" })
         .set("FileDescription", if nightly { "Atelier Scribe Nightly word processor" } else { "Atelier Scribe word processor" })
         .set("CompanyName", "Aetherion Nation")
         .set("LegalCopyright", "Copyright (c) Aetherion Nation and the WordCraft authors. MIT OR Apache-2.0.")
