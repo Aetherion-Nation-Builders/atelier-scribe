@@ -231,7 +231,7 @@ fn only_revoked(current: &Integrations, next: &Integrations) -> Integrations {
 fn consent_rows(on: &mut bool, ui: &mut egui::Ui, status: &AgentLinkStatus) {
     let saved = *on;
     Checkbox::new(Bind::bound(on)).label(Label::from(tl!("Let AI agents use this window"))).show(ui);
-    Text::new(tl!("AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."))
+    Text::new(tl!("AI apps on this computer connect through `wordcraft-cli mcp` given Atelier Scribe's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless Atelier Scribe's settings file names others), and open and save files only there."))
         .shade(Shade::Muted)
         .show(ui);
     if !saved {
