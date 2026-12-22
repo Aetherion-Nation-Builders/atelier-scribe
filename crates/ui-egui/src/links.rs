@@ -10,6 +10,8 @@ pub const SUITE: &str = "https://www.aetherionnnation.com/atelier";
 pub const APP_PAGE: &str = "https://www.aetherionnnation.com/atelier/scribe";
 /// Atelier Scribe's source repository.
 pub const GITHUB: &str = "https://github.com/Aetherion-Nation-Builders/atelier-scribe";
+/// Where a Nightly window's About sends "Report a problem".
+pub const ISSUES: &str = "https://github.com/Aetherion-Nation-Builders/atelier-scribe/issues";
 
 #[cfg(test)]
 mod tests {
@@ -19,5 +21,6 @@ mod tests {
     fn links_follow_the_atelier_scheme() {
         assert!(SUITE.starts_with(NATION) && APP_PAGE.starts_with(SUITE));
         assert!(APP_PAGE.ends_with("/scribe") && GITHUB.ends_with("/atelier-scribe"));
+        assert!(ISSUES.starts_with(GITHUB));
     }
 }
